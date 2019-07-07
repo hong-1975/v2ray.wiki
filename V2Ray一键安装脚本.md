@@ -92,7 +92,7 @@ chmod +x install.sh
 
 wget --no-check-certificate -O install.sh https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh && chmod +x install.sh && ./install.sh
 
-**bash &lt;(curl -s -L https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh)**
+bash &lt;(curl -s -L https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh)
 
 </code></pre>
 
