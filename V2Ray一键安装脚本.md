@@ -84,13 +84,15 @@ v3 版本，更加好用了。新年快乐！<br />
 
 <pre><code>bash &lt;(curl -s -L https://git.io/v2ray.sh)
 
+orororororororororororororororororororororororororororororororororoororororoorororoororor
+
 wget --no-check-certificate -O install.sh https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh
 chmod +x install.sh
 ./install.sh
 
 wget --no-check-certificate -O install.sh https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh && chmod +x install.sh && ./install.sh
 
-bash &lt;(curl -s -L https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh)
+**bash &lt;(curl -s -L https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh)**
 
 </code></pre>
 
