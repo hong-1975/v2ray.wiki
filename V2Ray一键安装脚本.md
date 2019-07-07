@@ -83,15 +83,12 @@ v3 版本，更加好用了。新年快乐！<br />
 使用 root 用户输入下面命令安装或卸载</p>
 
 <pre><code>bash &lt;(curl -s -L https://git.io/v2ray.sh)
-<pre><code>
 <pre><code>wget --no-check-certificate -O install.sh https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh
-<pre><code>
 <pre><code>chmod +x install.sh
-<pre><code>
+
 <pre><code>wget --no-check-certificate -O install.sh https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh && chmod +x install.sh
-<pre><code>
 <pre><code>bash <(curl -s -L https://raw.githubusercontent.com/hong-1975/v2ray/master/install.sh)
-<pre><code>
+
 </code></pre>
 
 <div class="post-ad">
